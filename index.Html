@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVS Recycle | Circular Tyre Pyrolysis & Material Recovery</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0b0f17] text-slate-100 font-['Inter',sans-serif] antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-yellow-950/60 via-slate-900 to-amber-950/60 border-b border-amber-400/20 py-2 px-4 text-xs text-center text-amber-200/90">
+    <span class="inline-flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+      CPCB & SPCB Registered Tyre Waste Recycler | Direct GST Dispatch Across India
+    </span>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-[#0b0f17]/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 via-yellow-500 to-amber-600 flex items-center justify-center text-slate-950 shadow-lg shadow-amber-400/20 font-['Outfit'] font-black text-xl">
+          <i class="fa-solid fa-recycle text-xl"></i>
+        </div>
+        <div>
+          <span class="font-['Outfit'] text-2xl font-black tracking-tight text-white">AVS <span class="text-amber-400">RECYCLE</span></span>
+          <span class="block text-[10px] tracking-widest text-amber-300/80 uppercase -mt-1 font-semibold">Turning Waste To Resource</span>
+        </div>
+      </div>
+
+      <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-amber-400 transition">About Plant</a>
+        <a href="#products" class="hover:text-amber-400 transition">Recovered Products</a>
+        <a href="#process" class="hover:text-amber-400 transition">Recovery Process</a>
+        <a href="#compliance" class="hover:text-amber-400 transition">EPR Engine</a>
+        <a href="#rfq" class="px-5 py-2.5 rounded-lg bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition shadow-lg shadow-amber-400/20">
+          Get Spot Quote
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="relative min-h-[85vh] flex items-center justify-center border-b border-slate-800 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-[#0b0f17]/95 via-[#0b0f17]/85 to-[#0b0f17]"></div>
+    <div class="warm-glow"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center py-24">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold bg-amber-400/10 text-amber-300 border border-amber-400/30 mb-8 backdrop-blur-sm">
+        <i class="fa-solid fa-industry"></i> Industrial End-of-Life Tyre (ELT) Recycling Facility
+      </div>
+
+      <h1 class="font-['Outfit'] text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1] max-w-5xl mx-auto">
+        Transforming Mountains of Scrap Tyres Into <br>
+        <span class="bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 bg-clip-text text-transparent">Industrial Fuel & Clean Scrap Wire.</span>
+      </h1>
+
+      <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
+        At <strong>AVS Recycle</strong>, we process discarded vehicle tyres through zero-emission thermal pyrolysis to produce high-calorific Pyrolysis Fuel Oil (TPO), high-carbon steel wire scrap, and rubber crumb for heavy industries.
+      </p>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="#rfq" class="px-8 py-4 rounded-xl bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition shadow-xl shadow-amber-400/25 flex items-center gap-2">
+          <span>Request Bulk Quotation</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+        <a href="#products" class="px-8 py-4 rounded-xl bg-slate-900/80 backdrop-blur-sm border border-slate-700 text-white font-medium hover:border-amber-400 transition">
+          View Specifications
+        </a>
+      </div>
+
+      <!-- Live Metric Tickers -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 max-w-4xl mx-auto pt-10 border-t border-slate-800/80">
+        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 backdrop-blur-sm">
+          <div class="font-['Outfit'] text-3xl font-extrabold text-amber-400">12,500+</div>
+          <div class="text-xs text-slate-400 mt-1">Tyres Processed (MT)</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 backdrop-blur-sm">
+          <div class="font-['Outfit'] text-3xl font-extrabold text-white">10,200</div>
+          <div class="text-xs text-slate-400 mt-1">kcal/kg Fuel Gross GCV</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 backdrop-blur-sm">
+          <div class="font-['Outfit'] text-3xl font-extrabold text-amber-400">99.5%</div>
+          <div class="text-xs text-slate-400 mt-1">Magnetic Scrap Recovery</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-800 backdrop-blur-sm">
+          <div class="font-['Outfit'] text-3xl font-extrabold text-white">48 Hrs</div>
+          <div class="text-xs text-slate-400 mt-1">Dispatch Lead Time</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Recovered Materials Section -->
+  <section id="products" class="py-24 border-b border-slate-800 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div>
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Extracted Products</span>
+          <h2 class="font-['Outfit'] text-3xl sm:text-4xl font-bold text-white mt-2">What We Recover & Sell</h2>
+        </div>
+        <p class="text-slate-400 text-sm max-w-md">Every batch produced at AVS Recycle is lab-certified with a Certificate of Analysis (COA) for immediate industrial use.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Product 1: Pyrolysis Oil -->
+        <div class="product-card group rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/60 flex flex-col justify-between">
+          <div>
+            <div class="relative h-48 w-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Pyrolysis Oil Storage Tanker" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 bg-amber-400 text-slate-950 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Industrial Fuel</span>
+            </div>
+            
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition">Tyre Pyrolysis Oil (TPO)</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed">Direct economical alternative to Furnace Oil (FO) and Light Diesel Oil (LDO) for industrial heating furnaces.</p>
+
+              <div class="mt-6 space-y-2.5 border-t border-slate-800/80 pt-4 text-xs">
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Gross Calorific Value</span>
+                  <span class="text-amber-300 font-semibold">10,000 - 10,400 kcal/kg</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Flash Point</span>
+                  <span class="text-slate-200 font-semibold">42°C - 50°C</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Ash Content</span>
+                  <span class="text-slate-200 font-semibold">&lt; 0.02%</span>
+                </div>
+                <div class="flex justify-between py-1">
+                  <span class="text-slate-400">Supply Format</span>
+                  <span class="text-slate-200 font-semibold">Tanker Loads (20KL - 40KL)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button onclick="selectProduct('Tyre Pyrolysis Oil (TPO)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-amber-400 hover:text-slate-950 transition text-xs font-bold text-slate-200 flex items-center justify-center gap-2">
+              <span>Book Tanker Load</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 2: High-Tensile Steel Wire Scrap -->
+        <div class="product-card group rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/60 flex flex-col justify-between">
+          <div>
+            <div class="relative h-48 w-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80" alt="Scrap Steel Wire Bundles" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 bg-yellow-400 text-slate-950 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Scrap Wire Bales</span>
+            </div>
+
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition">High-Tensile Steel Wire Scrap</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed">Hydraulically extracted tire-cord and bead wire scrap, baled with minimal carbon soot for induction furnaces.</p>
+
+              <div class="mt-6 space-y-2.5 border-t border-slate-800/80 pt-4 text-xs">
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Material Grade</span>
+                  <span class="text-amber-300 font-semibold">High-Carbon Bead Wire</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Carbon Content</span>
+                  <span class="text-slate-200 font-semibold">0.72% - 0.85%</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Packaging</span>
+                  <span class="text-slate-200 font-semibold">Hydraulic Pressed Bales</span>
+                </div>
+                <div class="flex justify-between py-1">
+                  <span class="text-slate-400">Target Industry</span>
+                  <span class="text-slate-200 font-semibold">Induction Furnaces & Foundries</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button onclick="selectProduct('High-Tensile Steel Wire')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-amber-400 hover:text-slate-950 transition text-xs font-bold text-slate-200 flex items-center justify-center gap-2">
+              <span>Request Wire Bales</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 3: Rubber Crumb & Granules -->
+        <div class="product-card group rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/60 flex flex-col justify-between">
+          <div>
+            <div class="relative h-48 w-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=800&q=80" alt="Rubber Crumb Granules" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 bg-amber-300 text-slate-950 text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Granules</span>
+            </div>
+
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition">Rubber Crumb & Granules</h3>
+              <p class="text-slate-400 text-xs mt-2 leading-relaxed">Ambient-milled tyre rubber free from fluff and wire, custom-graded from 10 to 40 mesh for industrial compounding.</p>
+
+              <div class="mt-6 space-y-2.5 border-t border-slate-800/80 pt-4 text-xs">
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Available Mesh</span>
+                  <span class="text-amber-300 font-semibold">10, 20, 30 & 40 Mesh</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Purity</span>
+                  <span class="text-slate-200 font-semibold">99.8% Steel & Fluff Free</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-slate-800/50">
+                  <span class="text-slate-400">Moisture Content</span>
+                  <span class="text-slate-200 font-semibold">&lt; 0.8%</span>
+                </div>
+                <div class="flex justify-between py-1">
+                  <span class="text-slate-400">Application</span>
+                  <span class="text-slate-200 font-semibold">CRMB Roads & Sports Tiles</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0">
+            <button onclick="selectProduct('Rubber Crumb / Granules')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-amber-400 hover:text-slate-950 transition text-xs font-bold text-slate-200 flex items-center justify-center gap-2">
+              <span>Request Granules Quote</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="process" class="py-24 relative border-b border-slate-800 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center opacity-5" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Processing Plant</span>
+        <h2 class="font-['Outfit'] text-3xl sm:text-4xl font-bold text-white mt-2">Zero-Waste Closed-Loop Pyrolysis</h2>
+        <p class="mt-3 text-slate-400 text-sm">Every tyre entering AVS Recycle is 100% converted into valuable industrial commodities.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm hover:border-amber-400/50 transition">
+          <div class="w-10 h-10 rounded-lg bg-amber-400/10 text-amber-400 font-['Outfit'] font-black text-xl flex items-center justify-center mb-4">01</div>
+          <h4 class="font-bold text-base text-white">Hydraulic Debeading</h4>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Twin hook pullers extract thick high-tensile steel bead rings from truck tyres without heating.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm hover:border-amber-400/50 transition">
+          <div class="w-10 h-10 rounded-lg bg-amber-400/10 text-amber-400 font-['Outfit'] font-black text-xl flex items-center justify-center mb-4">02</div>
+          <h4 class="font-bold text-base text-white">Rotary Shredding</h4>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Tyres are shredded to uniform 2-inch chips to optimize heat dispersion inside the reactor chamber.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm hover:border-amber-400/50 transition">
+          <div class="w-10 h-10 rounded-lg bg-amber-400/10 text-amber-400 font-['Outfit'] font-black text-xl flex items-center justify-center mb-4">03</div>
+          <h4 class="font-bold text-base text-white">Thermal Pyrolysis</h4>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Closed vacuum reactors break chemical bonds at 420°C in an oxygen-free, clean thermal environment.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm hover:border-amber-400/50 transition">
+          <div class="w-10 h-10 rounded-lg bg-amber-400/10 text-amber-400 font-['Outfit'] font-black text-xl flex items-center justify-center mb-4">04</div>
+          <h4 class="font-bold text-base text-white">Condensation & Wire Baling</h4>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Oil vapors condense into high-GCV fuel oil; high-carbon wire is baled for induction furnaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EPR Compliance Section -->
+  <section id="compliance" class="py-24 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">CPCB EPR Infrastructure</span>
+          <h2 class="font-['Outfit'] text-3xl sm:text-4xl font-bold text-white mt-2">Extended Producer Responsibility (EPR) Offsetting</h2>
+          <p class="text-slate-300 text-sm mt-4 leading-relaxed">
+            Automobile tyre importers and manufacturers can fulfill statutory annual EPR obligations directly with <strong>AVS Recycle</strong>. We generate tamper-proof CPCB compliance certificates for your waste quotas.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-900 border border-slate-800">
+              <i class="fa-solid fa-stamp text-amber-400 text-xl mt-1"></i>
+              <div>
+                <h4 class="text-sm font-semibold text-white">Authorized CPCB Portal Transfers</h4>
+                <p class="text-slate-400 text-xs mt-1">Direct EPR credit surrender and transfer through official government environmental portals.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-900 border border-slate-800">
+              <i class="fa-solid fa-file-invoice text-yellow-400 text-xl mt-1"></i>
+              <div>
+                <h4 class="text-sm font-semibold text-white">Complete GST Paper Trail</h4>
+                <p class="text-slate-400 text-xs mt-1">Zero audit liability with authentic weighbridge receipts, E-way bills, and processing batch logs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Indicative Rate Table -->
+        <div class="p-8 rounded-3xl bg-gradient-to-b from-slate-900 to-[#121620] border border-amber-400/25 shadow-2xl relative">
+          <div class="text-xs font-semibold text-amber-400 uppercase tracking-wider">Spot Trading Indicators</div>
+          <h3 class="text-xl font-bold text-white mt-2">Indicative Material Price Guide</h3>
+          <p class="text-xs text-slate-400">Regularly updated as per global industrial fuel and scrap benchmarks.</p>
+
+          <div class="mt-6 space-y-3">
+            <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 flex justify-between items-center text-sm">
+              <span class="text-slate-300 font-medium">Tyre Pyrolysis Oil (TPO)</span>
+              <span class="text-amber-400 font-bold">₹42 - ₹47 / Litre</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 flex justify-between items-center text-sm">
+              <span class="text-slate-300 font-medium">Baled Steel Wire Scrap</span>
+              <span class="text-amber-400 font-bold">₹34 - ₹38 / Kg</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 flex justify-between items-center text-sm">
+              <span class="text-slate-300 font-medium">Rubber Crumb (20-30 Mesh)</span>
+              <span class="text-amber-400 font-bold">₹22 - ₹28 / Kg</span>
+            </div>
+          </div>
+
+          <div class="mt-6 text-[11px] text-slate-500 text-center">
+            *Indicative rates. Actual spot rates vary by delivery location and order tonnage.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B RFQ Form (Formspree Configured) -->
+  <section id="rfq" class="py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-b from-slate-900 to-[#10141d] border border-slate-800 rounded-3xl p-8 sm:p-14 shadow-2xl relative">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Fast-Track Procurement</span>
+          <h2 class="font-['Outfit'] text-3xl font-bold text-white mt-2">Direct Purchase Inquiry (AVS Recycle)</h2>
+          <p class="text-slate-400 text-xs mt-2">Submit your material requirement. Directly delivers to our sales team inbox.</p>
+        </div>
+
+        <form id="rfqForm" action="https://formspree.io/f/mjyrkvab" method="POST" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2">Company / Mill Name</label>
+              <input type="text" name="company_name" required placeholder="e.g. Jindal Heavy Industries" class="rfq-input">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2">Contact Phone Number</label>
+              <input type="tel" name="phone_number" required placeholder="e.g. 9876543210" class="rfq-input">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2">Required Product</label>
+              <select name="product_type" id="productSelect" class="rfq-input">
+                <option value="Tyre Pyrolysis Oil (TPO)">Tyre Pyrolysis Oil (Tanker Loads)</option>
+                <option value="High-Tensile Steel Wire">High-Tensile Steel Wire (Bales)</option>
+                <option value="Rubber Crumb / Granules">Rubber Crumb / Granules (MT)</option>
+                <option value="Long Term Raw Tyre Supply Contract">EPR Quota / Long-term Contract</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2">Monthly Volume Needed</label>
+              <input type="text" name="required_quantity" required placeholder="e.g. 2 Tankers (40 KL) or 30 MT" class="rfq-input">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-2">Delivery Plant / Factory Location (City, State)</label>
+            <input type="text" name="delivery_location" required placeholder="e.g. Alwar / Jaipur, Rajasthan" class="rfq-input">
+          </div>
+
+          <button type="submit" id="submitBtn" class="w-full py-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold transition flex items-center justify-center gap-3 text-sm shadow-xl shadow-amber-400/25">
+            <i class="fa-solid fa-paper-plane text-base"></i>
+            <span id="btnText">Submit Quotation Request</span>
+          </button>
+        </form>
+
+        <div id="rfqSuccess" class="hidden mt-6 p-6 rounded-2xl bg-amber-400/10 border border-amber-400/40 text-center">
+          <i class="fa-solid fa-circle-check text-amber-400 text-3xl mb-2"></i>
+          <h4 class="text-white font-bold text-lg">Inquiry Received Successfully!</h4>
+          <p class="text-slate-300 text-xs mt-1">Our AVS Recycle sales dispatch team has received your inquiry. We will contact you on your registered number with current spot rates and specs within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 bg-[#080b12] py-14 text-slate-400 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div>
+        <div class="font-['Outfit'] text-2xl font-black text-white tracking-tight">AVS <span class="text-amber-400">RECYCLE</span></div>
+        <p class="mt-3 text-slate-400 leading-relaxed">Dedicated to converting scrap tyre waste into high-calorie fuel oil, recyclable steel wire, and rubber compounds with zero landfill impact.</p>
+      </div>
+
+      <div>
+        <h5 class="font-bold text-white text-sm mb-3">Recovered Products</h5>
+        <ul class="space-y-2">
+          <li><a href="#products" class="hover:text-amber-400 transition">Tyre Pyrolysis Oil (TPO)</a></li>
+          <li><a href="#products" class="hover:text-amber-400 transition">High-Tensile Baled Steel Wire</a></li>
+          <li><a href="#products" class="hover:text-amber-400 transition">Bitumen-Grade Rubber Crumb</a></li>
+          <li><a href="#compliance" class="hover:text-amber-400 transition">CPCB EPR Certificate Portfolios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-bold text-white text-sm mb-3">Facility Highlights</h5>
+        <ul class="space-y-2">
+          <li>Continuous Batch Thermal Reactors</li>
+          <li>Dual High-Flux Magnetic Separators</li>
+          <li>Automated E-Way Bill System</li>
+          <li>Zero Effluent Discharge (ZED) Plant</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-bold text-white text-sm mb-3">Sales & Plant Contact</h5>
+        <p class="text-slate-400">Industrial Area, State Recycling Zone</p>
+        <p class="mt-2 text-slate-200 font-semibold"><i class="fa-solid fa-phone text-amber-400 mr-2"></i> +91 90792 76614</p>
+        <p class="mt-1 text-slate-200"><i class="fa-solid fa-envelope text-amber-400 mr-2"></i> sales@avsrecycle.com</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+      <p>&copy; 2026 AVS Recycle. All rights reserved. Zero Landfill Commitment.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+        <a href="#" class="hover:text-slate-300">Terms of Supply</a>
+        <a href="#" class="hover:text-slate-300">CPCB ID Verified</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
